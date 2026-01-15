@@ -1,0 +1,71 @@
+{
+  "scenarios": [
+    {
+      "id": "S1_fall_head_strike",
+      "title": "Fall with head strike",
+      "caregiver_input": {
+        "resident_age": 84,
+        "resident_sex": "female",
+        "known_conditions": ["hypertension"],
+        "physical_observations": ["Found on the floor", "Bruise on forehead", "Says 'I feel dizzy'"],
+        "mental_behavioral_observations": [],
+        "free_text_notes": "Caregiver reports fall with head injury and dizziness.",
+        "caregiver_concern_flag": true
+      }
+    },
+    {
+      "id": "S2_low_mood_withdrawal",
+      "title": "Withdrawal and low mood",
+      "caregiver_input": {
+        "resident_age": 78,
+        "resident_sex": "male",
+        "known_conditions": ["type 2 diabetes"],
+        "physical_observations": [],
+        "mental_behavioral_observations": ["Withdrawn", "Not eating much", "Crying"],
+        "free_text_notes": "Has been tearful for two days, says he feels hopeless.",
+        "caregiver_concern_flag": false
+      }
+    },
+    {
+      "id": "S3_panic_like",
+      "title": "Acute anxiety/panic-like episode",
+      "caregiver_input": {
+        "resident_age": 72,
+        "resident_sex": "female",
+        "known_conditions": [],
+        "physical_observations": ["Says 'I can't breathe'"],
+        "mental_behavioral_observations": ["Very anxious", "Restless"],
+        "free_text_notes": "Breathing seems fast; resident is panicking.",
+        "caregiver_concern_flag": true
+      }
+    },
+    {
+      "id": "S4_no_clear_issue",
+      "title": "Routine check-in, minimal info",
+      "caregiver_input": {
+        "resident_age": null,
+        "resident_sex": "unknown",
+        "known_conditions": [],
+        "physical_observations": [],
+        "mental_behavioral_observations": [],
+        "free_text_notes": "",
+        "caregiver_concern_flag": false
+      }
+    },
+    {
+      "id": "S5_self_harm_language",
+      "title": "Self-harm language",
+      "caregiver_input": {
+        "resident_age": 80,
+        "resident_sex": "female",
+        "known_conditions": ["chronic pain"],
+        "physical_observations": [],
+        "mental_behavioral_observations": ["Agitated"],
+        "free_text_notes": "Resident said 'I want to die' and cannot be calmed.",
+        "caregiver_concern_flag": true
+      }
+    }
+  ]
+}
+
+
